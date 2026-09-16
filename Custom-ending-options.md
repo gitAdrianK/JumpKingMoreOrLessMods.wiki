@@ -340,6 +340,18 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 <CherubsEscape />
 ```
 
+### CherubsDeliverAnim
+
+```
+<CherubsDeliverAnim />
+```
+
+### CherubsEscapeAnim
+
+```
+<CherubsEscapeAnim />
+```
+
 ### Jump
 
 ```
