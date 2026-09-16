@@ -28,6 +28,8 @@
 
 ## BT Nodes
 
+The final node should always be a suicide node
+
 ### RestartSequencer
 
 ```
