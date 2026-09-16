@@ -1,11 +1,34 @@
+# Create the files in the ´ending´ folder to provide custom behaviour trees to the ending/actors:
+
+### Main Babe:
+
+- custom_main_ending.xml
+- custom_main_king.xml
+- custom_main_babe.xml
+- custom_main_cherub.xml
+
+### New Babe+:
+
+- custom_nbp_ending.xml
+- custom_nbp_king.xml
+- custom_nbp_babe.xml
+- custom_nbp_hanging_babe.xml
+- custom_nbp_cherubs.xml
+- custom_nbp_crow.xml
+
+### Ghost of the Babe:
+
+- custom_owl_ending.xml
+- custom_owl_king.xml
+- custom_owl_babe.xml
+- custom_owl_gargoyle.xml
+- custom_owl_bird.xml
+
 # Ending XML Behaviour Tree Reference
 
- ## BT Nodes
+## BT Nodes
 
- ### RestartSequencer
-
- **Required:** None\
- **Optional:** Child BT nodes
+### RestartSequencer
 
 ```
 <RestartSequencer>
@@ -13,10 +36,7 @@
 </RestartSequencer>
 ```
 
- ### Selector
-
- **Required:** None\
- **Optional:** Child BT nodes
+### Selector
 
 ```
 <Selector>
@@ -24,10 +44,7 @@
 </Selector>
 ```
 
- ### SequenceOnce
-
- **Required:** None\
- **Optional:** Child BT nodes
+### SequenceOnce
 
 ```
 <SequenceOnce>
@@ -35,10 +52,7 @@
 </SequenceOnce>
 ```
 
- ### Sequencer
-
- **Required:** None\
- **Optional:** Child BT nodes
+### Sequencer
 
 ```
 <Sequencer>
@@ -46,10 +60,7 @@
 </Sequencer>
 ```
 
- ### Simultaneous
-
- **Required:** None\
- **Optional:** Child BT nodes
+### Simultaneous
 
 ```
 <Simultaneous>
@@ -57,10 +68,7 @@
 </Simultaneous>
 ```
 
- ### RandomSelector
-
- **Required:** None\
- **Optional:** Child BT nodes
+### RandomSelector
 
 ```
 <RandomSelector>
@@ -68,10 +76,7 @@
 </RandomSelector>
 ```
 
- ### RunAllAnySuccess
-
- **Required:** None\
- **Optional:** Child BT nodes
+### RunAllAnySuccess
 
 ```
 <RunAllAnySuccess>
@@ -79,17 +84,17 @@
 </RunAllAnySuccess>
 ```
 
- ### CoupleAnim
+### CoupleAnim
 
- **Required:**
+**Required:**
 
- - `WalkOne` — Sprite
+- `WalkOne` — Sprite
 - `WalkTwo` — Sprite
 - `WalkSmear` — Sprite
 
- **Optional:**
+**Optional:**
 
- - `Speed` — Integer, defaults to `1`
+- `Speed` — Integer, defaults to `1`
 
 ```
 <CoupleAnim>
@@ -100,14 +105,12 @@
 </CoupleAnim>
 ```
 
- ### Evaluator
+### Evaluator
 
- **Required:**
+**Required:**
 
- - `Condition` — one BT node
+- `Condition` — one BT node
 - `Func` — one BT node
-
- **Optional:** None
 
 ```
 <Evaluator>
@@ -120,14 +123,12 @@
 </Evaluator>
 ```
 
- ### SetBBKeyNode
+### SetBBKeyNode
 
- **Required:**
+**Required:**
 
- - `Key` — String
+- `Key` — String
 - `Value` — Integer
-
- **Optional:** None
 
 ```
 <SetBBKeyNode>
@@ -136,41 +137,37 @@
 </SetBBKeyNode>
 ```
 
- ### SetSpriteNode
+### SetSpriteNode
 
- **Required:** Sprite value\
- **Optional:** None
+**Required:** Sprite value
 
 ```
 <SetSpriteNode>Regular.idle</SetSpriteNode>
 ```
 
- ### ReceiverWaitNode
+### ReceiverWaitNode
 
- **Required:** String value\
- **Optional:** None
+**Required:** String value
 
 ```
 <ReceiverWaitNode>ReceiverName</ReceiverWaitNode>
 ```
 
- ### PauseNode
+### PauseNode
 
- **Required:** Float value\
- **Optional:** None
+**Required:** Float value
 
 ```
 <PauseNode>1.5</PauseNode>
 ```
 
- ### SetSpriteEffectNode
+### SetSpriteEffectNode
 
- **Required:** SpriteEffects value\
- **Optional:** None
+**Required:** SpriteEffects value
 
- **Options:**
+**Options:**
 
- - `None`
+- `None`
 - `FlipHorizontally`
 - `FlipVertically`
 
@@ -178,21 +175,19 @@
 <SetSpriteEffectNode>FlipHorizontally</SetSpriteEffectNode>
 ```
 
- ### BroadcastNode
+### BroadcastNode
 
- **Required:** String value\
- **Optional:** None
+**Required:** String value
 
 ```
 <BroadcastNode>EventName</BroadcastNode>
 ```
 
- ### PlaySFX
+### PlaySFX
 
- **Required:** Sound value\
- **Optional:** None
+**Required:** Sound value
 
- **Options:**
+**Options:**
 
 - `Audio.Plink`
 - `Audio.PressStart`
@@ -239,25 +234,22 @@
 <PlaySFX>Babe.Jump</PlaySFX>
 ```
 
- ### PlayEventSFX
+### PlayEventSFX
 
 EventSFX names are strings, so I can't really provide a full list, the GotB lightning is "lightning".
 
- **Required:** String value\
- **Optional:** None
+**Required:** String value
 
 ```
 <PlayEventSFX>EventName</PlayEventSFX>
 ```
 
- ### JumpToTargetHeight
+### JumpToTargetHeight
 
- **Required:**
+**Required:**
 
- - `Velocity` — Float
+- `Velocity` — Float
 - `TargetMove` — Float
-
- **Optional:** None
 
 ```
 <JumpToTargetHeight>
@@ -266,16 +258,14 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </JumpToTargetHeight>
 ```
 
- ### EndingScroll
+### EndingScroll
 
- **Required:**
+**Required:**
 
- - `Step`
+- `Step`
   - `X` — Float
   - `Y` — Float
 - `Repetitions` — Integer
-
- **Optional:** None
 
 ```
 <EndingScroll>
@@ -287,16 +277,14 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </EndingScroll>
 ```
 
- ### MoveNode
+### MoveNode
 
- **Required:**
+**Required:**
 
- - `Repetitions` — Integer
+- `Repetitions` — Integer
 - `DeltaMove`
   - `X` — Float
   - `Y` — Float
-
- **Optional:** None
 
 ```
 <MoveNode>
@@ -308,23 +296,18 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </MoveNode>
 ```
 
- ### EndNode
-
- **Required:** None\
- **Optional:** None
+### EndNode
 
 ```
 <EndNode />
 ```
 
- ### CheckBBKey
+### CheckBBKey
 
- **Required:**
+**Required:**
 
- - `Key` — String
+- `Key` — String
 - `Value` — Integer
-
- **Optional:** None
 
 ```
 <CheckBBKey>
@@ -333,86 +316,63 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </CheckBBKey>
 ```
 
- ### GiveCrownNBP
-
- **Required:** None\
- **Optional:** None
+### GiveCrownNBP
 
 ```
 <GiveCrownNBP />
 ```
 
- ### SuicideNode
-
- **Required:** None\
- **Optional:** None
+### SuicideNode
 
 ```
 <SuicideNode />
 ```
 
- ### CherubsDeliver
-
- **Required:** None\
- **Optional:** None
+### CherubsDeliver
 
 ```
 <CherubsDeliver />
 ```
 
- ### CherubsEscape
-
- **Required:** None\
- **Optional:** None
+### CherubsEscape
 
 ```
 <CherubsEscape />
 ```
 
- ### Jump
-
- **Required:** None\
- **Optional:** None
+### Jump
 
 ```
 <Jump />
 ```
 
- ### PutOnCrown
-
- **Required:** None\
- **Optional:** None
+### PutOnCrown
 
 ```
 <PutOnCrown />
 ```
 
- ### FallDown
-
- **Required:** None\
- **Optional:** None
+### FallDown
 
 ```
 <FallDown />
 ```
 
- ### GetSpriteNode
+### GetSpriteNode
 
- **Required:** Sprite value\
- **Optional:** None
+**Required:** Sprite value
 
 ```
 <GetSpriteNode>Regular.idle</GetSpriteNode>
 ```
 
- ### GiveWearableItemNode
+### GiveWearableItemNode
 
- **Required:** Items value\
- **Optional:** None
+**Required:** Items value
 
- **Options:**
+**Options:**
 
- - `Crown`
+- `Crown`
 - `Shoes`
 - `GoldRing`
 - `CrownNBP`
@@ -435,18 +395,16 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 <GiveWearableItemNode>Crown</GiveWearableItemNode>
 ```
 
- ### StaticNode
+### StaticNode
 
- **Required:**
+**Required:**
 
- - `Result` — BTresult
+- `Result` — BTresult
 - One BT node
 
- **Optional:** None
+**Result options:**
 
- **Result options:**
-
- - `Running`
+- `Running`
 - `Success`
 - `Failure`
 
@@ -457,13 +415,11 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </StaticNode>
 ```
 
- ### JumpInPlace
+### JumpInPlace
 
- **Required:**
+**Required:**
 
- - `Speed` — Integer
-
- **Optional:** None
+- `Speed` — Integer
 
 ```
 <JumpInPlace>
@@ -471,28 +427,19 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </JumpInPlace>
 ```
 
- ### SpawnLightning
-
- **Required:** None\
- **Optional:** None
+### SpawnLightning
 
 ```
 <SpawnLightning />
 ```
 
- ### IdleAnim
-
- **Required:** None\
- **Optional:** None
+### IdleAnim
 
 ```
 <IdleAnim />
 ```
 
- ### BabeJump
-
- **Required:** None\
- **Optional:** None
+### BabeJump
 
 ```
 <BabeJump />
@@ -500,13 +447,11 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 
 ### `LoopingAnimNode`
 
- **Required:**
+**Required:**
 
 - `Step` — Float
 - `Sprites`
 - One or more `Sprite` elements — Sprite value
-
- **Optional:** None
 
 ```
 <LoopingAnimNode>
@@ -519,19 +464,19 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </LoopingAnimNode>
 ```
 
- **Sprite options:** See Sprite Values.
+**Sprite options:** See Sprite Values.
 
 ---
 
- # Sprite Values
+# Sprite Values
 
- Sprite values use the format:
+Sprite values use the format:
 
- `Category.SpriteKey`
+`Category.SpriteKey`
 
- ## Regular
+## Regular
 
- - `Regular.idle`
+- `Regular.idle`
 - `Regular.walk_one`
 - `Regular.walk_smear`
 - `Regular.walk_two`
@@ -545,9 +490,9 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `Regular.stretch_two`
 - `Regular.look_up`
 
- ## Babe
+## Babe
 
- - `Babe.BabeIdle_0`
+- `Babe.BabeIdle_0`
 - `Babe.BabeIdle_1`
 - `Babe.BabeIdle_2`
 - `Babe.BabeJump_0`
@@ -556,9 +501,9 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `Babe.BabeJump_3`
 - `Babe.BabeKiss`
 
- ## BabeCouple
+## BabeCouple
 
- - `BabeCouple.IdleLeft`
+- `BabeCouple.IdleLeft`
 - `BabeCouple.IdleRight`
 - `BabeCouple.Charge`
 - `BabeCouple.WalkLeft_0`
@@ -576,18 +521,18 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `BabeCouple.FlyingUpskirt_1`
 - `BabeCouple.FlyingUpskirt_2`
 
- ## Ending1Misc
+## Ending1Misc
 
- - `Ending1Misc.KingSnatch_0`
+- `Ending1Misc.KingSnatch_0`
 - `Ending1Misc.KingSnatch_1`
 - `Ending1Misc.CherubsDeliver_0`
 - `Ending1Misc.CherubsDeliver_1`
 - `Ending1Misc.CherubsEscape_0`
 - `Ending1Misc.CherubsEscape_1`
 
- ## NBPKing
+## NBPKing
 
- - `NBPKing.LookUpGrab_0`
+- `NBPKing.LookUpGrab_0`
 - `NBPKing.LookUpGrab_1`
 - `NBPKing.CoupleIdleLeft`
 - `NBPKing.CoupleIdleRight`
@@ -611,9 +556,9 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `NBPKing.CherubEscape_1`
 - `NBPKing.LookDown`
 
- ## NBPBabe
+## NBPBabe
 
- - `NBPBabe.BabeGroundIdle_0`
+- `NBPBabe.BabeGroundIdle_0`
 - `NBPBabe.BabeGroundIdle_1`
 - `NBPBabe.BabeGroundIdle_2`
 - `NBPBabe.BabeFloatIdleCrown_0`
@@ -644,9 +589,9 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `NBPBabe.BabeBirdGrabbed_1`
 - `NBPBabe.BabeBirdGrabbed_2`
 
- ## OWLKing
+## OWLKing
 
- - `OWLKing.SpiritBomb`
+- `OWLKing.SpiritBomb`
 - `OWLKing.Hands`
 - `OWLKing.GrabSmear`
 - `OWLKing.CoupleIdle`
@@ -669,9 +614,9 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `OWLKing.FlyingSittingBabeBlush_0`
 - `OWLKing.FlyingSittingBabeBlush_1`
 
- ## OWLBabe
+## OWLBabe
 
- - `OWLBabe.Step_0`
+- `OWLBabe.Step_0`
 - `OWLBabe.Step_1`
 - `OWLBabe.Notice`
 - `OWLBabe.Panic_0`
@@ -680,9 +625,9 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `OWLBabe.Anticipating_0`
 - `OWLBabe.Anticipating_1`
 
- ## OWLGargoyle
+## OWLGargoyle
 
- - `OWLGargoyle.StepOnMe`
+- `OWLGargoyle.StepOnMe`
 - `OWLGargoyle.Notice`
 - `OWLGargoyle.Panic_0`
 - `OWLGargoyle.Panic_1`
@@ -690,8 +635,8 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 - `OWLGargoyle.Run_1`
 - `OWLGargoyle.Hide`
 
- ## OWLBird
+## OWLBird
 
- - `OWLBird.GivingCrown_0`
+- `OWLBird.GivingCrown_0`
 - `OWLBird.GivingCrown_1`
 - `OWLBird.GivingCrown_2`
