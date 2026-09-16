@@ -115,10 +115,10 @@
 ```
 <Evaluator>
     <Condition>
-        <BT_NODE />
+        <!-- BT node -->
     </Condition>
     <Func>
-        <BT_NODE />
+        <!-- BT node -->
     </Func>
 </Evaluator>
 ```
