@@ -238,6 +238,8 @@ Here is the complete GitHub-ready documentation as a single copyable block.
 
  ### PlayEventSFX
 
+EventSFX names are strings, so I can't really provide a full list, the GotB lightning is "lightning".
+
  **Required:** String value\
  **Optional:** None
 
