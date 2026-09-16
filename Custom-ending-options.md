@@ -1,4 +1,4 @@
-# Create the files in the ´ending´ folder to provide custom behaviour trees to the ending/actors:
+# Create the files in the `ending` folder to provide custom behaviour trees to the ending/actors:
 
 ### Main Babe:
 
