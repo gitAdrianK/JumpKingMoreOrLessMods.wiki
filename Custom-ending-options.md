@@ -2,6 +2,7 @@
 
 - `Animations` node
 - Not all nodes are usable by all actors/some are specific to one actor/ending
+- Testing all this
 
 # Create the files in the `ending` folder to provide custom behaviour trees to the ending/actors:
 
