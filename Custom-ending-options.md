@@ -324,6 +324,12 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 <GiveCrownNBP />
 ```
 
+### PlayMusic
+
+```
+<PlayMusic />
+```
+
 ### SuicideNode
 
 ```
