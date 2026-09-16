@@ -1,7 +1,3 @@
-Here is the complete GitHub-ready documentation as a single copyable block.
-
- Ending XML Behaviour Tree Reference
-
 # Ending XML Behaviour Tree Reference
 
  ## BT Nodes
