@@ -194,7 +194,14 @@
 
  **Options:**
 
- - `Babe.Jump`
+- `Audio.Plink`
+- `Audio.PressStart`
+- `Audio.NewLocation`
+- `Audio.Talking`
+- `Audio.RaymanSFX`
+- `Audio.WaterSplashEnter`
+- `Audio.WaterSplashExit`
+- `Babe.Jump`
 - `Babe.Kiss`
 - `Babe.Mou`
 - `Babe.Pickup`
@@ -481,6 +488,38 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 ```
 <IdleAnim />
 ```
+
+ ### BabeJump
+
+ **Required:** None\
+ **Optional:** None
+
+```
+<BabeJump />
+```
+
+### `LoopingAnimNode`
+
+ **Required:**
+
+- `Step` — Float
+- `Sprites`
+- One or more `Sprite` elements — Sprite value
+
+ **Optional:** None
+
+```
+<LoopingAnimNode>
+    <Step>0.1</Step>
+    <Sprites>
+        <Sprite>NBPBabe.BabeGroundIdle_0</Sprite>
+        <Sprite>NBPBabe.BabeGroundIdle_1</Sprite>
+        <Sprite>NBPBabe.BabeGroundIdle_2</Sprite>
+    </Sprites>
+</LoopingAnimNode>
+```
+
+ **Sprite options:** See Sprite Values.
 
 ---
 
