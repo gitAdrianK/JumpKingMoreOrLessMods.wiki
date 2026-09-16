@@ -5,7 +5,7 @@ Yes its AI generated slop, so there are probably explanations for nodes that are
 <!--?end-->
 <!--?start name="assistant-pending-9028594e-39c0-423f-820e-d6753f4728e7-committed"-->
 <!--?start name="assistant-pending-9028594e-39c0-423f-820e-d6753f4728e7-committed-block-0"-->
-<html><head></head><body><p dir="ltr">Absolutely.<!--?marker name="assistant-pending-9028594e-39c0-423f-820e-d6753f4728e7-pending-tail"--> </p>
+<html><head></head><body><p dir="ltr"><!--?marker name="assistant-pending-9028594e-39c0-423f-820e-d6753f4728e7-pending-tail"--> </p>
 <h1 dir="ltr">Ending XML Behaviour Tree Reference</h1>
 <p dir="ltr">This document describes every behaviour-tree node supported by <code>EndingXmlParser</code>, including its XML syntax, required and optional elements, accepted values, and sprite/item/result enumerations.</p>
 <h2 dir="ltr">XML conventions</h2>
