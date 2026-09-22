@@ -36,6 +36,8 @@
 
 The final node should always be a suicide node
 
+## Composites
+
 ### RestartSequencer
 
 ```
@@ -92,33 +94,14 @@ The final node should always be a suicide node
 </RunAllAnySuccess>
 ```
 
-### CoupleAnim
-
-**Required:**
-
-- `WalkOne` — Sprite
-- `WalkTwo` — Sprite
-- `WalkSmear` — Sprite
-
-**Optional:**
-
-- `Speed` — Integer, defaults to `1`
-
-```
-<CoupleAnim>
-    <WalkOne>Regular.walk_one</WalkOne>
-    <WalkTwo>Regular.walk_two</WalkTwo>
-    <WalkSmear>Regular.walk_smear</WalkSmear>
-    <Speed>1</Speed>
-</CoupleAnim>
-```
+## other
 
 ### Evaluator
 
 **Required:**
 
-- `Condition` — one BT node
-- `Func` — one BT node
+- `Condition` - one BT node
+- `Func` - one BT node
 
 ```
 <Evaluator>
@@ -131,18 +114,52 @@ The final node should always be a suicide node
 </Evaluator>
 ```
 
-### SetBBKeyNode
+### EndingScroll
 
 **Required:**
 
-- `Key` — String
-- `Value` — Integer
+- `Step`
+  - `X` - Float
+  - `Y` - Float
+- `Repetitions` - Integer
 
 ```
-<SetBBKeyNode>
-    <Key>MyKey</Key>
-    <Value>1</Value>
-</SetBBKeyNode>
+<EndingScroll>
+    <Step>
+        <X>1.0</X>
+        <Y>0.0</Y>
+    </Step>
+    <Repetitions>30</Repetitions>
+</EndingScroll>
+```
+
+### CoupleAnim
+
+**Required:**
+
+- `WalkOne` - Sprite
+- `WalkTwo` - Sprite
+- `WalkSmear` - Sprite
+
+**Optional:**
+
+- `Speed` - Integer, defaults to `1`
+
+```
+<CoupleAnim>
+    <WalkOne>Regular.walk_one</WalkOne>
+    <WalkTwo>Regular.walk_two</WalkTwo>
+    <WalkSmear>Regular.walk_smear</WalkSmear>
+    <Speed>1</Speed>
+</CoupleAnim>
+```
+
+### PauseNode
+
+**Required:** Float value
+
+```
+<PauseNode>1.5</PauseNode>
 ```
 
 ### SetSpriteNode
@@ -153,20 +170,15 @@ The final node should always be a suicide node
 <SetSpriteNode>Regular.idle</SetSpriteNode>
 ```
 
-### ReceiverWaitNode
 
-**Required:** String value
+### GetSpriteNode
 
-```
-<ReceiverWaitNode>ReceiverName</ReceiverWaitNode>
-```
+Does the same as SetSpriteNode
 
-### PauseNode
-
-**Required:** Float value
+**Required:** Sprite value
 
 ```
-<PauseNode>1.5</PauseNode>
+<GetSpriteNode>Regular.idle</GetSpriteNode>
 ```
 
 ### SetSpriteEffectNode
@@ -181,6 +193,14 @@ The final node should always be a suicide node
 
 ```
 <SetSpriteEffectNode>FlipHorizontally</SetSpriteEffectNode>
+```
+
+### ReceiverWaitNode
+
+**Required:** String value
+
+```
+<ReceiverWaitNode>ReceiverName</ReceiverWaitNode>
 ```
 
 ### BroadcastNode
@@ -242,57 +262,14 @@ The final node should always be a suicide node
 <PlaySFX>Babe.Jump</PlaySFX>
 ```
 
-### PlayEventSFX
-
-EventSFX names are strings, so I can't really provide a full list, the GotB lightning is "lightning".
-
-**Required:** String value
-
-```
-<PlayEventSFX>EventName</PlayEventSFX>
-```
-
-### JumpToTargetHeight
-
-**Required:**
-
-- `Velocity` — Float
-- `TargetMove` — Float
-
-```
-<JumpToTargetHeight>
-    <Velocity>10.0</Velocity>
-    <TargetMove>100.0</TargetMove>
-</JumpToTargetHeight>
-```
-
-### EndingScroll
-
-**Required:**
-
-- `Step`
-  - `X` — Float
-  - `Y` — Float
-- `Repetitions` — Integer
-
-```
-<EndingScroll>
-    <Step>
-        <X>1.0</X>
-        <Y>0.0</Y>
-    </Step>
-    <Repetitions>30</Repetitions>
-</EndingScroll>
-```
-
 ### MoveNode
 
 **Required:**
 
-- `Repetitions` — Integer
+- `Repetitions` - Integer
 - `DeltaMove`
-  - `X` — Float
-  - `Y` — Float
+  - `X` - Float
+  - `Y` - Float
 
 ```
 <MoveNode>
@@ -304,18 +281,12 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </MoveNode>
 ```
 
-### EndNode
-
-```
-<EndNode />
-```
-
 ### CheckBBKey
 
 **Required:**
 
-- `Key` — String
-- `Value` — Integer
+- `Key` - String
+- `Value` - Integer
 
 ```
 <CheckBBKey>
@@ -324,25 +295,23 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </CheckBBKey>
 ```
 
-### GiveCrownNBP
+### SetBBKeyNode
+
+**Required:**
+
+- `Key` - String
+- `Value` - Integer
 
 ```
-<GiveCrownNBP />
-```
-
-### PlayMusic
-
-```
-<PlayMusic />
-```
-
-### SuicideNode
-
-```
-<SuicideNode />
+<SetBBKeyNode>
+    <Key>MyKey</Key>
+    <Value>1</Value>
+</SetBBKeyNode>
 ```
 
 ### CherubsDeliver
+
+Only MB and NB+
 
 ```
 <CherubsDeliver />
@@ -350,52 +319,10 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 
 ### CherubsEscape
 
+Only MB and NB+
+
 ```
 <CherubsEscape />
-```
-
-### CherubsDeliverAnim
-
-```
-<CherubsDeliverAnim />
-```
-
-### CherubsEscapeAnim
-
-```
-<CherubsEscapeAnim />
-```
-
-### Jump
-
-```
-<Jump />
-```
-
-### PutOnCrown
-
-```
-<PutOnCrown />
-```
-
-### JumpUp
-
-```
-<JumpUp />
-```
-
-### FallDown
-
-```
-<FallDown />
-```
-
-### GetSpriteNode
-
-**Required:** Sprite value
-
-```
-<GetSpriteNode>Regular.idle</GetSpriteNode>
 ```
 
 ### GiveWearableItemNode
@@ -406,18 +333,21 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 
 - `Crown`
 - `Shoes`
-- `GoldRing`
 - `CrownNBP`
-- `Ruby`
 - `SnakeRing`
 - `GiantBoots`
-- `Silver`
 - `Cap`
 - `GnomeHat`
 - `Tunic`
 - `YellowShoes`
 - `CrownOwl`
 - `CapeOwl`
+
+Non-wearable/invalid items
+
+- `GoldRing`
+- `Ruby`
+- `Silver`
 - `BabeGhostItem`
 - `GhostFragment`
 - `Shroom`
@@ -431,7 +361,7 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 
 **Required:**
 
-- `Result` — BTresult
+- `Result` - BTresult
 - One BT node
 
 **Result options:**
@@ -447,50 +377,13 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 </StaticNode>
 ```
 
-### JumpInPlace
-
-**Required:**
-
-- `Speed` — Integer
-
-```
-<JumpInPlace>
-    <Speed>10</Speed>
-</JumpInPlace>
-```
-
-### SpawnLightning
-
-```
-<SpawnLightning />
-```
-
-### IdleAnim
-
-```
-<IdleAnim />
-```
-
-### BabeJump
-
-```
-<BabeJump />
-```
-
-
-### IsBirdDone
-
-```
-<IsBirdDone />
-```
-
 ### `LoopingAnimNode`
 
 **Required:**
 
-- `Step` — Float
+- `Step` - Float
 - `Sprites`
-- One or more `Sprite` elements — Sprite value
+- One or more `Sprite` elements - Sprite value
 
 ```
 <LoopingAnimNode>
@@ -504,6 +397,147 @@ EventSFX names are strings, so I can't really provide a full list, the GotB ligh
 ```
 
 **Sprite options:** See Sprite Values.
+
+### PlayMusic
+
+```
+<PlayMusic />
+```
+
+### EndNode
+
+```
+<EndNode />
+```
+
+### SuicideNode
+
+```
+<SuicideNode />
+```
+
+## Main Babe specific
+
+They might still be usable in other endings but are otherwise set in what they do
+
+### JumpUp
+
+From king
+
+```
+<JumpUp />
+```
+
+### FallDown
+
+From king
+
+```
+<FallDown />
+```
+
+### JumpToTargetHeight
+
+From king
+
+**Required:**
+
+- `Velocity` - Float
+- `TargetMove` - Float
+
+```
+<JumpToTargetHeight>
+    <Velocity>10.0</Velocity>
+    <TargetMove>100.0</TargetMove>
+</JumpToTargetHeight>
+```
+
+### JumpInPlace
+
+From king  
+JumpToTargetHeight with speed already set
+
+**Required:**
+
+- `Speed` - Integer
+
+```
+<JumpInPlace>
+    <Speed>10</Speed>
+</JumpInPlace>
+```
+
+### Jump
+
+From babe
+
+```
+<Jump />
+```
+
+### IdleAnim
+
+From babe
+
+```
+<IdleAnim />
+```
+
+### PutOnCrown
+
+```
+<PutOnCrown />
+```
+
+### CherubsDeliverAnim
+
+```
+<CherubsDeliverAnim />
+```
+
+### CherubsEscapeAnim
+
+```
+<CherubsEscapeAnim />
+```
+
+## New Babe+ specific
+
+### BabeJump
+
+```
+<BabeJump />
+```
+
+### GiveCrownNBP
+
+```
+<GiveCrownNBP />
+```
+
+## Ghost of the Babe specific
+
+### IsBirdDone
+
+```
+<IsBirdDone />
+```
+
+### PlayEventSFX
+
+EventSFX names are strings, so I can't really provide a full list, the GotB lightning is "lightning".
+
+**Required:** String value
+
+```
+<PlayEventSFX>EventName</PlayEventSFX>
+```
+
+### SpawnLightning
+
+```
+<SpawnLightning />
+```
 
 ---
 
