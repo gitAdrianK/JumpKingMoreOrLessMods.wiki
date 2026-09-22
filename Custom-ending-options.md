@@ -713,3 +713,86 @@ Sprite values use the format:
 - `OWLBird.GivingCrown_0`
 - `OWLBird.GivingCrown_1`
 - `OWLBird.GivingCrown_2`
+
+# Main babe, actor babe example, but I added lightning everywhere
+
+File: `custom_main_babe.xml`
+
+```
+<Simultaneous>
+    <Selector>
+        <Evaluator>
+            <Condition>
+                <CheckBBKey>
+                    <Key>BB_DO_IDLE_KEY</Key>
+                    <Value>0</Value>
+                </CheckBBKey>
+            </Condition>
+            <Func>
+                <IdleAnim/>
+            </Func>
+        </Evaluator>
+    </Selector>
+    <Sequencer>
+        <SetBBKeyNode>
+            <Key>BB_DO_IDLE_KEY</Key>
+            <Value>0</Value>
+        </SetBBKeyNode>
+        <ReceiverWaitNode>scroll over 123</ReceiverWaitNode>
+        <PauseNode>1.0</PauseNode>
+        <SpawnLightning/>
+        <SetBBKeyNode>
+            <Key>BB_DO_IDLE_KEY</Key>
+            <Value>1</Value>
+        </SetBBKeyNode>
+        <SetSpriteNode>Babe.BabeJump_0</SetSpriteNode>
+        <PauseNode>0.5</PauseNode>
+        <SpawnLightning/>
+        <PlaySFX>Menu.Select</PlaySFX>
+        <Jump/>
+        <SetSpriteNode>Babe.BabeJump_3</SetSpriteNode>
+        <PlaySFX>Menu.TitleHit</PlaySFX>
+        <PauseNode>0.1</PauseNode>
+        <SetBBKeyNode>
+            <Key>BB_DO_IDLE_KEY</Key>
+            <Value>0</Value>
+        </SetBBKeyNode>
+        <PauseNode>0.5</PauseNode>
+        <SpawnLightning/>
+        <MoveNode>
+            <Repetitions>44</Repetitions>
+            <DeltaMove>
+                <X>-1</X>
+                <Y>0</Y>
+            </DeltaMove>
+        </MoveNode>
+        <PauseNode>0.4</PauseNode>
+        <SpawnLightning/>
+        <SetBBKeyNode>
+            <Key>BB_DO_IDLE_KEY</Key>
+            <Value>1</Value>
+        </SetBBKeyNode>
+        <SetSpriteNode>Babe.BabeKiss</SetSpriteNode>
+        <PlaySFX>Babe.Kiss</PlaySFX>
+        <PauseNode>0.5</PauseNode>
+        <SpawnLightning/>
+        <SetBBKeyNode>
+            <Key>BB_DO_IDLE_KEY</Key>
+            <Value>0</Value>
+        </SetBBKeyNode>
+        <BroadcastNode>cherub play</BroadcastNode>
+        <PauseNode>1.0</PauseNode>
+        <SpawnLightning/>
+        <MoveNode>
+            <Repetitions>8</Repetitions>
+            <DeltaMove>
+                <X>1</X>
+                <Y>0</Y>
+            </DeltaMove>
+        </MoveNode>
+        <ReceiverWaitNode>KILL</ReceiverWaitNode>
+        <PlaySFX>Babe.Pickup</PlaySFX>
+        <SuicideNode/>
+    </Sequencer>
+</Simultaneous>
+```
